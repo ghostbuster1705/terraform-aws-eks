@@ -1,0 +1,10 @@
+# Terraform state — содержит sensitive данные
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# AWS credentials — никогда не заливать!
+*.pem
+*.key
+.env
